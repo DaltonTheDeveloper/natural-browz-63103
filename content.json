@@ -1,0 +1,32 @@
+{
+  "name": "Natural Browz",
+  "tagline": "Saint Louis's secret for naturally perfect, stunning brows",
+  "about": "At Natural Browz, we believe everyone in Saint Louis deserves to wake up with beautiful, effortless brows. Located right here in the heart of our vibrant city, we're dedicated to helping you achieve your ideal look with precision and care. Forget the daily struggle \u2013 our expert techniques are designed to enhance your natural beauty, giving you confidence that lasts. We're not just a salon; we're your friendly neighborhood brow specialists, committed to making you feel comfortable and fabulous. Come visit us and let's craft the brows you've always dreamed of.",
+  "services": [
+    {
+      "name": "Microblading & Microshading",
+      "description": "Achieve perfectly defined, natural-looking brows that last. Our skilled artists create realistic hair-like strokes or a soft, powdered effect, customizing the shape and color to complement your unique features beautifully."
+    },
+    {
+      "name": "Brow Lamination",
+      "description": "Tame unruly brow hairs and set them into a desired, fluffy shape. This popular treatment gives you fuller-looking, sleek brows, reducing the need for daily styling and creating a polished, symmetrical appearance."
+    },
+    {
+      "name": "Brow Tint & Wax",
+      "description": "Enhance your natural brow color and achieve a clean, sculpted shape. Our gentle waxing removes unwanted hair, while a custom tint adds definition, making your brows appear fuller and more prominent without makeup."
+    }
+  ],
+  "phone": "+13144701617",
+  "address": "1313 Washington Avenue, Saint Louis, MO, 63103",
+  "city": "Saint Louis",
+  "state": "MO",
+  "zip": "63103",
+  "rating": null,
+  "review_count": 0,
+  "colors": {
+    "primary": "#437df1",
+    "accent": "#946362"
+  },
+  "recommended_domain": "naturalbrowz.us",
+  "template": "bold"
+}
